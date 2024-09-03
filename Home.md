@@ -4,8 +4,8 @@ This JIRA Cloud Plugin create a new Project Permission 'Manage Version'. The use
 1. A new Project Permission
 <img width="1097" alt="Screenshot 2024-09-03 at 9 29 36 AM" src="https://github.com/user-attachments/assets/615e1bc5-3c30-4389-83ce-644a08ae67df">
 
-2. View Project Specific Versions
-<img width="1429" alt="Screenshot 2024-09-03 at 9 19 33 AM" src="https://github.com/user-attachments/assets/480b8011-9492-427c-998a-dcca12601a78">
+2. View Project Specific Versions and click on name of version to open version specific detail page
+<img width="1398" alt="Screenshot 2024-09-03 at 12 26 42 PM" src="https://github.com/user-attachments/assets/72b8bbc2-776a-4964-9c2d-a489bb342ec1">
 
 3. Use filter to find version
 <img width="589" alt="Screenshot 2024-09-03 at 9 21 20 AM" src="https://github.com/user-attachments/assets/bcbf4279-4dd7-43fc-91aa-28229036e89c">
