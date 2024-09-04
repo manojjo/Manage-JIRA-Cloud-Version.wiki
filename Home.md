@@ -15,7 +15,7 @@ Users can view a list of all project-specific versions in the project’s versio
 
 ### 3. Filter Versions
 A search and filter functionality is provided to help users quickly find specific versions. Versions can be filtered based on name, and status to make it easier to manage large lists of versions. The plugin also supports sorting on table columns in the version list view. Users can sort by any of the available columns such as version name, start date, or release date. Sorting can be done in ascending or descending order by clicking the column headers.
-<img width="589" alt="Screenshot 2024-09-03 at 9 21 20 AM" src="https://github.com/user-attachments/assets/bcbf4279-4dd7-43fc-91aa-28229036e89c">
+<img width="641" alt="image" src="https://github.com/user-attachments/assets/6f407805-079d-4858-b897-112f3b64a4d0">
 
 ### 4. Create or Edit Versions
 Users with the "Manage Version" permission can:
