@@ -11,10 +11,10 @@ The plugin adds a dedicated permission to the project's permission scheme, calle
 ### 2. View Project Versions
 Users can view a list of all project-specific versions in the project’s version management section. Each version is displayed along with key details such as the name, start date, release date, and status.
 **Version Details:** Clicking on a version’s name opens a detailed page, where users can view more details about the version's properties.
-<img width="1398" alt="Screenshot 2024-09-03 at 12 26 42 PM" src="https://github.com/user-attachments/assets/72b8bbc2-776a-4964-9c2d-a489bb342ec1">
+<img width="1399" alt="Screenshot 2024-09-04 at 6 24 06 PM" src="https://github.com/user-attachments/assets/6fc1291b-376d-4ad6-925b-8641e6275706">
 
 ### 3. Filter Versions
-A search and filter functionality is provided to help users quickly find specific versions. Versions can be filtered based on name, and status to make it easier to manage large lists of versions.
+A search and filter functionality is provided to help users quickly find specific versions. Versions can be filtered based on name, and status to make it easier to manage large lists of versions. The plugin also supports sorting on table columns in the version list view. Users can sort by any of the available columns such as version name, start date, or release date. Sorting can be done in ascending or descending order by clicking the column headers.
 <img width="589" alt="Screenshot 2024-09-03 at 9 21 20 AM" src="https://github.com/user-attachments/assets/bcbf4279-4dd7-43fc-91aa-28229036e89c">
 
 ### 4. Create or Edit Versions
