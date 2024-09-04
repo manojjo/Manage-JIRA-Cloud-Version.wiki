@@ -37,7 +37,7 @@ To ensure data accuracy and consistency, the following validations are enforced:
 <img width="383" alt="Screenshot 2024-09-03 at 9 26 04 AM" src="https://github.com/user-attachments/assets/33d1746c-891c-404e-b6cd-298463ddafa7">
 
 ## Limitation
-### Delete Version: Users with the "Manage Version" permission cannot delete versions. Only users with full Project Administrator rights are allowed to delete versions. This ensures that version deletions, which are often more critical and irreversible, remain in the hands of trusted administrators.
+**Delete Version:** Users with the "Manage Version" permission cannot delete versions. Only users with full Project Administrator rights are allowed to delete versions. This ensures that version deletions, which are often more critical and irreversible, remain in the hands of trusted administrators.
 
 ### Use Case
 In scenarios where multiple teams are working on the same project, such as with Jira Align programs mapped to a single project, there are often multiple Scrum Masters or Product Owners who need to manage versions. Instead of granting Project Administrator rights to all these users, you can assign them the "Manage Version" permission. This approach allows them to create and edit versions as needed without giving them full control over project settings. This helps maintain security while enabling collaborative version management across teams.
