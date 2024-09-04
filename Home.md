@@ -21,9 +21,9 @@ A search and filter functionality is provided to help users quickly find specifi
 Users with the "Manage Version" permission can:
 **Create New Versions:** Define new versions by specifying the version name, start date, release date, and optional description.
 **Edit Existing Versions:** Modify details of an existing version, such as changing the name, updating dates, or changing the status.
-<img width="559" alt="Screenshot 2024-09-03 at 9 22 32 AM" src="https://github.com/user-attachments/assets/27c6a951-a8aa-4634-bfc6-9fd34a3fe729">
+<img width="670" alt="Screenshot 2024-09-04 at 6 26 48 PM" src="https://github.com/user-attachments/assets/54fae38a-b067-4c85-acb2-63a261286ca4">
 
-<img width="601" alt="Screenshot 2024-09-03 at 9 22 58 AM 2" src="https://github.com/user-attachments/assets/01d06733-e561-40c9-923a-44ca0cf3b31a">
+<img width="747" alt="image" src="https://github.com/user-attachments/assets/aa7d183d-4e4b-45ac-a8aa-8323d5aaa9f9">
 
 ### 5. Validation for Key Fields
 To ensure data accuracy and consistency, the following validations are enforced:
