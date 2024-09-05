@@ -25,7 +25,7 @@ Users with the "Manage Version" permission can:
 **Create New Versions:** Define new versions by specifying the version name, start date, release date, and optional description.
 **Edit Existing Versions:** Modify details of an existing version, such as changing the name, updating dates, or changing the status.
 <img width="695" alt="image" src="https://github.com/user-attachments/assets/0de43f72-26ec-4daf-af1b-c694f099dcb3">
-<img width="695" alt="image" src="https://github.com/user-attachments/assets/00d3861f-9dba-4b4d-820d-03b54a06dda2">
+<img width="637" alt="image" src="https://github.com/user-attachments/assets/6df8c3c9-af46-47f0-9d2e-f9d5c25b5fc8">
 
 
 ### 5. Validation for Key Fields
