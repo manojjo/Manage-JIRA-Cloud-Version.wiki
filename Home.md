@@ -10,6 +10,7 @@ The plugin adds a dedicated permission to the project's permission scheme, calle
 
 ### 2. View Project Versions
 Users can view a list of all project-specific versions in the project’s version management section. Each version is displayed along with key details such as the name, start date, release date, and status.
+
 **Version Details:** Clicking on a version’s name opens a detailed page, where users can view more details about the version's properties.
 <img width="1406" alt="Screenshot 2024-09-05 at 6 46 47 AM" src="https://github.com/user-attachments/assets/ac30e662-ec00-45f3-a5ed-caeff08704bd">
 
