@@ -20,7 +20,9 @@ We take the security of your data seriously. The App operates within Atlassian's
 
 6. Your Rights
 
-You have the right to: Access: Request access to the information the App collects about you. 
+You have the right to: 
+
+Access: Request access to the information the App collects about you. 
 
 Correction: Request corrections to any information that is inaccurate or incomplete. 
 
