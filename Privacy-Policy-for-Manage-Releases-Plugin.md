@@ -1,6 +1,6 @@
 1. Introduction
 
-This Privacy Policy describes how the Manage Version Plugin (the "App") collects, uses, and shares information about you when you use the App within Atlassian Jira Cloud. By using the App, you agree to the collection and use of information in accordance with this policy.
+This Privacy Policy describes how the Manage Releases Plugin (the "App") collects, uses, and shares information about you when you use the App within Atlassian Jira Cloud. By using the App, you agree to the collection and use of information in accordance with this policy.
 
 2. Information We Collect
 
@@ -20,7 +20,9 @@ We take the security of your data seriously. The App operates within Atlassian's
 
 6. Your Rights
 
-You have the right to: Access: Request access to the information the App collects about you. Correction: Request corrections to any information that is inaccurate or incomplete. Deletion: Request the deletion of your information if it is no longer necessary for the purposes for which it was collected.
+You have the right to: Access: Request access to the information the App collects about you. 
+Correction: Request corrections to any information that is inaccurate or incomplete. 
+Deletion: Request the deletion of your information if it is no longer necessary for the purposes for which it was collected.
 
 7. Changes to This Privacy Policy
 
