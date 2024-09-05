@@ -20,8 +20,6 @@ Users can view a list of all project-specific Versions/Releases in the projectâ€
 ### 3. Filter Versions/Releases
 A search and filter functionality is provided to help users quickly find specific versions. Versions can be filtered based on name, and status to make it easier to manage large lists of versions. The plugin also supports sorting on table columns in the version list view. Users can sort by any of the available columns such as version name, start date, or release date. Sorting can be done in ascending or descending order by clicking the column headers.
 
-<img width="1414" alt="image" src="https://github.com/user-attachments/assets/75748a25-e1ae-460b-8ad3-20e69729d7e1">
-
 <img width="1414" alt="image" src="https://github.com/user-attachments/assets/8dcc6990-6067-44d0-9390-5fb4a3407002">
 
 
@@ -30,7 +28,7 @@ Users with the "Manage Version" permission can:
 **Create New Versions:** Define new versions by specifying the version name, start date, release date, and optional description.
 **Edit Existing Versions:** Modify details of an existing version, such as changing the name, updating dates, or changing the status.
 
-<img width="695" alt="image" src="https://github.com/user-attachments/assets/0de43f72-26ec-4daf-af1b-c694f099dcb3">
+<img width="627" alt="image" src="https://github.com/user-attachments/assets/fd53ed0a-ccdc-4059-83ed-baec5757efd1">
 
 <img width="637" alt="image" src="https://github.com/user-attachments/assets/6df8c3c9-af46-47f0-9d2e-f9d5c25b5fc8">
 
@@ -41,9 +39,11 @@ To ensure data accuracy and consistency, validations are enforced:
 **Start Date:** Cannot be later than the release date.
 **Release Date:** Must be a valid date, and if specified, cannot precede the start date.
 
-<img width="695" alt="image" src="https://github.com/user-attachments/assets/48387b94-814f-474f-9362-0ab683ea978a">
-
 <img width="576" alt="image" src="https://github.com/user-attachments/assets/37761620-ef6d-4abc-9207-37e8f651ede1">
+
+
+<img width="586" alt="image" src="https://github.com/user-attachments/assets/4e0edcb5-5a1f-4e62-9641-4d924cd50536">
+
 
 <img width="575" alt="image" src="https://github.com/user-attachments/assets/aa954942-013b-45e1-9ef4-9cbaafaa9f58">
 
