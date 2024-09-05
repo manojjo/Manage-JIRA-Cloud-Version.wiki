@@ -11,30 +11,32 @@ The plugin adds a dedicated permission to the project's permission scheme, calle
 ### 2. View Project Versions
 Users can view a list of all project-specific versions in the project’s version management section. Each version is displayed along with key details such as the name, start date, release date, and status.
 **Version Details:** Clicking on a version’s name opens a detailed page, where users can view more details about the version's properties.
-<img width="1399" alt="Screenshot 2024-09-04 at 6 24 06 PM" src="https://github.com/user-attachments/assets/6fc1291b-376d-4ad6-925b-8641e6275706">
+<img width="1406" alt="Screenshot 2024-09-05 at 6 46 47 AM" src="https://github.com/user-attachments/assets/ac30e662-ec00-45f3-a5ed-caeff08704bd">
+
 
 ### 3. Filter Versions
 A search and filter functionality is provided to help users quickly find specific versions. Versions can be filtered based on name, and status to make it easier to manage large lists of versions. The plugin also supports sorting on table columns in the version list view. Users can sort by any of the available columns such as version name, start date, or release date. Sorting can be done in ascending or descending order by clicking the column headers.
-<img width="641" alt="image" src="https://github.com/user-attachments/assets/6f407805-079d-4858-b897-112f3b64a4d0">
+<img width="1414" alt="image" src="https://github.com/user-attachments/assets/75748a25-e1ae-460b-8ad3-20e69729d7e1">
+<img width="1414" alt="image" src="https://github.com/user-attachments/assets/8dcc6990-6067-44d0-9390-5fb4a3407002">
+
 
 ### 4. Create or Edit Versions
 Users with the "Manage Version" permission can:
 **Create New Versions:** Define new versions by specifying the version name, start date, release date, and optional description.
 **Edit Existing Versions:** Modify details of an existing version, such as changing the name, updating dates, or changing the status.
-<img width="670" alt="Screenshot 2024-09-04 at 6 26 48 PM" src="https://github.com/user-attachments/assets/54fae38a-b067-4c85-acb2-63a261286ca4">
+<img width="695" alt="image" src="https://github.com/user-attachments/assets/0de43f72-26ec-4daf-af1b-c694f099dcb3">
+<img width="695" alt="image" src="https://github.com/user-attachments/assets/00d3861f-9dba-4b4d-820d-03b54a06dda2">
 
-<img width="747" alt="image" src="https://github.com/user-attachments/assets/aa7d183d-4e4b-45ac-a8aa-8323d5aaa9f9">
 
 ### 5. Validation for Key Fields
-To ensure data accuracy and consistency, the following validations are enforced:
+To ensure data accuracy and consistency, validations are enforced:
 **Name:** A unique name is required for each version.
 **Start Date:** Cannot be later than the release date.
 **Release Date:** Must be a valid date, and if specified, cannot precede the start date.
-<img width="420" alt="Screenshot 2024-09-03 at 9 24 24 AM" src="https://github.com/user-attachments/assets/0996dcca-83bd-4d4b-ac0e-818d82ba825c">
+<img width="695" alt="image" src="https://github.com/user-attachments/assets/48387b94-814f-474f-9362-0ab683ea978a">
+<img width="576" alt="image" src="https://github.com/user-attachments/assets/37761620-ef6d-4abc-9207-37e8f651ede1">
+<img width="575" alt="image" src="https://github.com/user-attachments/assets/aa954942-013b-45e1-9ef4-9cbaafaa9f58">
 
-<img width="393" alt="Screenshot 2024-09-03 at 9 25 05 AM" src="https://github.com/user-attachments/assets/ae071c70-3b34-47e7-9ba8-eccdc4fc1d69">
-
-<img width="383" alt="Screenshot 2024-09-03 at 9 26 04 AM" src="https://github.com/user-attachments/assets/33d1746c-891c-404e-b6cd-298463ddafa7">
 
 ## Limitation
 **Delete Version:** Users with the "Manage Version" permission cannot delete versions. Only users with full Project Administrator rights are allowed to delete versions. This ensures that version deletions, which are often more critical and irreversible, remain in the hands of trusted administrators.
