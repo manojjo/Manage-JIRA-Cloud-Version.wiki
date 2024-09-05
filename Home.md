@@ -14,13 +14,13 @@ Users can view a list of all project-specific Versions/Releases in the project�
 
 **Version Details:** Clicking on a version’s name opens a detailed page, where users can view more details about the version's properties.
 
-<img width="1406" alt="Screenshot 2024-09-05 at 6 46 47 AM" src="https://github.com/user-attachments/assets/ac30e662-ec00-45f3-a5ed-caeff08704bd">
+<img width="1097" alt="Screenshot 2024-09-05 at 6 46 47 AM" src="https://github.com/user-attachments/assets/ac30e662-ec00-45f3-a5ed-caeff08704bd">
 
 
 ### Filter Versions/Releases
 A search and filter functionality is provided to help users quickly find specific versions. Versions can be filtered based on name, and status to make it easier to manage large lists of versions. The plugin also supports sorting on table columns in the version list view. Users can sort by any of the available columns such as version name, start date, or release date. Sorting can be done in ascending or descending order by clicking the column headers.
 
-<img width="1414" alt="image" src="https://github.com/user-attachments/assets/8dcc6990-6067-44d0-9390-5fb4a3407002">
+<img width="1097" alt="image" src="https://github.com/user-attachments/assets/8dcc6990-6067-44d0-9390-5fb4a3407002">
 
 
 ### Create or Edit Versions/Releases
@@ -30,7 +30,7 @@ Users with the "Manage Version" permission can:
 
 <img width="627" alt="image" src="https://github.com/user-attachments/assets/fd53ed0a-ccdc-4059-83ed-baec5757efd1">
 
-<img width="637" alt="image" src="https://github.com/user-attachments/assets/6df8c3c9-af46-47f0-9d2e-f9d5c25b5fc8">
+<img width="627" alt="image" src="https://github.com/user-attachments/assets/6df8c3c9-af46-47f0-9d2e-f9d5c25b5fc8">
 
 
 ### Validation Errors
@@ -42,10 +42,10 @@ To ensure data accuracy and consistency, validations are enforced:
 <img width="576" alt="image" src="https://github.com/user-attachments/assets/37761620-ef6d-4abc-9207-37e8f651ede1">
 
 
-<img width="586" alt="image" src="https://github.com/user-attachments/assets/4e0edcb5-5a1f-4e62-9641-4d924cd50536">
+<img width="576" alt="image" src="https://github.com/user-attachments/assets/4e0edcb5-5a1f-4e62-9641-4d924cd50536">
 
 
-<img width="575" alt="image" src="https://github.com/user-attachments/assets/aa954942-013b-45e1-9ef4-9cbaafaa9f58">
+<img width="576" alt="image" src="https://github.com/user-attachments/assets/aa954942-013b-45e1-9ef4-9cbaafaa9f58">
 
 
 ## Limitation
