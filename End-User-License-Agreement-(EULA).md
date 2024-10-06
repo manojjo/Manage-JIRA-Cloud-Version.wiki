@@ -1,7 +1,7 @@
 _Manage Version_
 Version 1.0
 ### Effective Date: 10/06/2024
-This End User License Agreement (“Agreement”) is a legal agreement between you (either an individual or a single entity) (“End User” or “You”) and [MJ Jugad Apps](email:support@mj-jugad-apps.atlassian.net) ("Provider", "we", "us", or "our"), the developer of the Manage Version app (“App”), for the use of the App available via the Atlassian Marketplace. By installing, accessing, or otherwise using the App, You agree to be bound by the terms of this Agreement. If You do not agree to the terms of this Agreement, You may not install, access, or use the App.
+This End User License Agreement (“Agreement”) is a legal agreement between you (either an individual or a single entity) (“End User” or “You”) and [MJ Jugad Apps](mailto:support@mj-jugad-apps.atlassian.net) ("Provider", "we", "us", or "our"), the developer of the Manage Version app (“App”), for the use of the App available via the Atlassian Marketplace. By installing, accessing, or otherwise using the App, You agree to be bound by the terms of this Agreement. If You do not agree to the terms of this Agreement, You may not install, access, or use the App.
 ### 1. Grant of License
 We grant You a non-exclusive, non-transferable, revocable license to install and use the App within the Atlassian Jira software ecosystem for the purpose of managing Jira project versions, subject to the terms of this Agreement.
 ### 2. Permitted Use
@@ -30,4 +30,4 @@ This Agreement shall be governed by and construed in accordance with the laws of
 ### 11. Entire Agreement
 This Agreement constitutes the entire understanding between You and Us regarding the use of the App and supersedes any prior agreements or understandings, whether written or oral, regarding the App.
 ### 12. Contact Information
-If You have any questions about this Agreement, please contact us at [MJ Jugad Apps](support@mj-jugad-apps.atlassian.net).
+If You have any questions about this Agreement, please contact us at [MJ Jugad Apps](mailto:support@mj-jugad-apps.atlassian.net).
