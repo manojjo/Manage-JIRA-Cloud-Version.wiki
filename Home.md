@@ -11,8 +11,6 @@ The plugin adds a dedicated permission to the project's permission scheme, calle
 
 ### View Project Versions/Releases
 
-<img width="1701" alt="ManageReleasesLink" src="https://github.com/user-attachments/assets/daedc72b-32b8-452d-b538-0f7308e9fa44">
-
 Users can view a list of all project-specific Versions/Releases in the project’s **Manage Releases** section. Each version is displayed along with key details such as the name, start date, release date, and status.
 
 **Version Details:** Clicking on a version’s name opens a detailed page, where users can view more details about the version's properties.
