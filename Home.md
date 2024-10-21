@@ -17,7 +17,6 @@ Users can view a list of all project-specific Versions/Releases in the projectâ€
 
 <img width="1701" alt="ManageReleasesLink" src="https://github.com/user-attachments/assets/b399d88e-8f7f-48f1-b103-1239839a4a4e">
 
-<img width="1454" alt="ManageVersionList" src="https://github.com/user-attachments/assets/f8f774d1-26e2-464f-b3a1-77b5ace57a10">
 
 ### Filter Versions/Releases
 A search and filter functionality is provided to help users quickly find specific versions. Versions can be filtered based on name, and status to make it easier to manage large lists of versions. The plugin also supports sorting on table columns in the version list view. Users can sort by any of the available columns such as version name, start date, or release date. Sorting can be done in ascending or descending order by clicking the column headers.
